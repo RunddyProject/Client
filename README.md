@@ -129,6 +129,16 @@ src/
 - 디자인 토큰은 `scripts/tokens`에서 생성되며, 생성 파일은 직접 수정하지 않습니다.
 - 모바일 중심 레이아웃을 기준으로 `max-w-xl`, `dvh`, safe-area inset을 사용합니다.
 
+### 검색 엔진 최적화
+
+| 검색 결과 노출 및 진입 |
+| --- |
+| <img src='docs/images/search-seo.gif' width='200px' alt='검색 결과 노출 및 진입' /> |
+
+- `lang="ko"`, `title`, `description`, `keywords` 메타 태그로 검색 결과에 서비스명과 설명이 노출되도록 구성했습니다.
+- Open Graph / Twitter Card 메타 태그와 `og_image`로 링크 공유 시 미리보기를 제공합니다.
+- `manifest.json`, favicon, apple-touch-icon을 갖춰 브라우저와 홈 화면 추가 환경을 지원합니다.
+
 ## 주요 화면과 라우트
 
 | Route                   | 설명                  | 인증     |
