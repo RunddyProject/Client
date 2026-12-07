@@ -16,6 +16,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 코스 탐색
 
+| 지도 탐색 및 코스 선택 | 상세 필터 |
+| --- | --- |
+| <img src='docs/images/explore-map.gif' width='200px' alt='지도 탐색 및 코스 선택' /> | <img src='docs/images/filter.gif' width='200px' alt='상세 필터' /> |
+
 - 지도/목록 전환으로 코스 탐색
 - 현재 지도 중심 또는 사용자 GPS 위치 기준 재검색
 - 검색어 기반 코스 검색과, 검색 결과가 없을 때 Naver geocoding fallback
@@ -32,6 +36,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 코스 상세
 
+| 코스 정보 및 고도 차트 | 코스 공유 | 리뷰 작성 |
+| --- | --- | --- |
+| <img src='docs/images/course-detail.gif' width='200px' alt='코스 정보 및 고도 차트' /> | <img src='docs/images/share.gif' width='200px' alt='코스 공유' /> | <img src='docs/images/review.gif' width='200px' alt='리뷰 작성' /> |
+
 - 코스 기본 정보, 거리, 고도, 형태, 환경 정보 표시
 - Naver Map 기반 상세 경로 확인
 - 고도 차트 시각화
@@ -41,6 +49,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 사용자 기능
 
+| 로그인 안내 | 코스 저장 | 마이페이지 |
+| --- | --- | --- |
+| <img src='docs/images/login-required.gif' width='200px' alt='로그인 안내' /> | <img src='docs/images/bookmark.gif' width='200px' alt='코스 저장' /> | <img src='docs/images/mypage.gif' width='200px' alt='마이페이지' /> |
+
 - Kakao/Naver OAuth 로그인
 - JWT access token 저장 및 refresh token 기반 갱신
 - 인증이 필요한 액션에서 전역 로그인 안내 다이얼로그 표시
@@ -48,6 +60,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 - 프로필 수정 및 회원 탈퇴
 
 ### 코스 등록
+
+| GPX 코스 등록 | 내가 등록한 코스 |
+| --- | --- |
+| <img src='docs/images/course-upload.gif' width='200px' alt='GPX 코스 등록' /> | <img src='docs/images/my-course.gif' width='200px' alt='내가 등록한 코스' /> |
 
 - GPX 파일 직접 업로드
 - GPX preview, 코스 거리, 고도 데이터, 시작/종료 지점 주소 추출
