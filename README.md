@@ -1,4 +1,6 @@
-# Runddy Client
+![Runddy](public/og_image.png)
+
+# [Runddy Client](https://www.runddy.co.kr)
 
 러닝 코스를 지도에서 탐색하고, GPX/Strava 기록으로 나만의 코스를 등록할 수 있는 모바일 우선 러닝 코스 플랫폼입니다.
 
