@@ -1,4 +1,6 @@
-# Runddy Client
+![Runddy](public/og_image.png)
+
+# [Runddy Client](https://www.runddy.co.kr)
 
 러닝 코스를 지도에서 탐색하고, GPX/Strava 기록으로 나만의 코스를 등록할 수 있는 모바일 우선 러닝 코스 플랫폼입니다.
 
@@ -16,6 +18,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 코스 탐색
 
+| 지도 탐색 및 코스 선택 |
+| --- |
+| <img src='docs/images/explore-map.gif' width='200px' alt='지도 탐색 및 코스 선택' /> |
+
 - 지도/목록 전환으로 코스 탐색
 - 현재 지도 중심 또는 사용자 GPS 위치 기준 재검색
 - 검색어 기반 코스 검색과, 검색 결과가 없을 때 Naver geocoding fallback
@@ -24,6 +30,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 필터링
 
+| 상세 필터 | 코스 분류(마라톤) |
+| --- | --- |
+| <img src='docs/images/filter.gif' width='200px' alt='상세 필터' /> | <img src='docs/images/course-type.gif' width='200px' alt='코스 분류(마라톤)' /> |
+
 - 공식 코스 / 사용자 코스 구분
 - 난이도, 러닝 환경, 코스 형태 필터
 - 거리, 고도 조건 필터
@@ -31,6 +41,14 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 - 필터 조건에 맞는 코스 수 조회
 
 ### 코스 상세
+
+| 코스 정보 및 고도 차트 | 코스 공유 | GPX 다운로드 |
+| --- | --- | --- |
+| <img src='docs/images/course-detail.gif' width='200px' alt='코스 정보 및 고도 차트' /> | <img src='docs/images/share.gif' width='200px' alt='코스 공유' /> | <img src='docs/images/gpx-download.gif' width='200px' alt='GPX 다운로드' /> |
+
+| 리뷰 작성 | 리뷰 수정 |
+| --- | --- |
+| <img src='docs/images/review.gif' width='200px' alt='리뷰 작성' /> | <img src='docs/images/review-edit.gif' width='200px' alt='리뷰 수정' /> |
 
 - 코스 기본 정보, 거리, 고도, 형태, 환경 정보 표시
 - Naver Map 기반 상세 경로 확인
@@ -41,6 +59,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 사용자 기능
 
+| 로그인 안내 | 코스 저장 | 마이페이지 |
+| --- | --- | --- |
+| <img src='docs/images/login-required.gif' width='200px' alt='로그인 안내' /> | <img src='docs/images/bookmark.gif' width='200px' alt='코스 저장' /> | <img src='docs/images/mypage.gif' width='200px' alt='마이페이지' /> |
+
 - Kakao/Naver OAuth 로그인
 - JWT access token 저장 및 refresh token 기반 갱신
 - 인증이 필요한 액션에서 전역 로그인 안내 다이얼로그 표시
@@ -48,6 +70,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 - 프로필 수정 및 회원 탈퇴
 
 ### 코스 등록
+
+| GPX 코스 등록 | 내가 등록한 코스 |
+| --- | --- |
+| <img src='docs/images/course-upload.gif' width='200px' alt='GPX 코스 등록' /> | <img src='docs/images/my-course.gif' width='200px' alt='내가 등록한 코스' /> |
 
 - GPX 파일 직접 업로드
 - GPX preview, 코스 거리, 고도 데이터, 시작/종료 지점 주소 추출
@@ -112,6 +138,16 @@ src/
 - Tailwind CSS 4 기반의 semantic color와 typography utility를 사용합니다.
 - 디자인 토큰은 `scripts/tokens`에서 생성되며, 생성 파일은 직접 수정하지 않습니다.
 - 모바일 중심 레이아웃을 기준으로 `max-w-xl`, `dvh`, safe-area inset을 사용합니다.
+
+### 검색 엔진 최적화
+
+| 검색 결과 노출 및 진입 |
+| --- |
+| <img src='docs/images/search-seo.gif' width='200px' alt='검색 결과 노출 및 진입' /> |
+
+- `lang="ko"`, `title`, `description`, `keywords` 메타 태그로 검색 결과에 서비스명과 설명이 노출되도록 구성했습니다.
+- Open Graph / Twitter Card 메타 태그와 `og_image`로 링크 공유 시 미리보기를 제공합니다.
+- `manifest.json`, favicon, apple-touch-icon을 갖춰 브라우저와 홈 화면 추가 환경을 지원합니다.
 
 ## 주요 화면과 라우트
 
