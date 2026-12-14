@@ -18,9 +18,9 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 코스 탐색
 
-| 지도 탐색 및 코스 선택 | 상세 필터 |
-| --- | --- |
-| <img src='docs/images/explore-map.gif' width='200px' alt='지도 탐색 및 코스 선택' /> | <img src='docs/images/filter.gif' width='200px' alt='상세 필터' /> |
+| 지도 탐색 및 코스 선택 |
+| --- |
+| <img src='docs/images/explore-map.gif' width='200px' alt='지도 탐색 및 코스 선택' /> |
 
 - 지도/목록 전환으로 코스 탐색
 - 현재 지도 중심 또는 사용자 GPS 위치 기준 재검색
@@ -30,6 +30,10 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 필터링
 
+| 상세 필터 | 코스 분류(마라톤) |
+| --- | --- |
+| <img src='docs/images/filter.gif' width='200px' alt='상세 필터' /> | <img src='docs/images/course-type.gif' width='200px' alt='코스 분류(마라톤)' /> |
+
 - 공식 코스 / 사용자 코스 구분
 - 난이도, 러닝 환경, 코스 형태 필터
 - 거리, 고도 조건 필터
@@ -38,9 +42,13 @@ Runddy Client는 “어디를 달릴지 고르는 순간”에 집중합니다. 
 
 ### 코스 상세
 
-| 코스 정보 및 고도 차트 | 코스 공유 | 리뷰 작성 |
+| 코스 정보 및 고도 차트 | 코스 공유 | GPX 다운로드 |
 | --- | --- | --- |
-| <img src='docs/images/course-detail.gif' width='200px' alt='코스 정보 및 고도 차트' /> | <img src='docs/images/share.gif' width='200px' alt='코스 공유' /> | <img src='docs/images/review.gif' width='200px' alt='리뷰 작성' /> |
+| <img src='docs/images/course-detail.gif' width='200px' alt='코스 정보 및 고도 차트' /> | <img src='docs/images/share.gif' width='200px' alt='코스 공유' /> | <img src='docs/images/gpx-download.gif' width='200px' alt='GPX 다운로드' /> |
+
+| 리뷰 작성 | 리뷰 수정 |
+| --- | --- |
+| <img src='docs/images/review.gif' width='200px' alt='리뷰 작성' /> | <img src='docs/images/review-edit.gif' width='200px' alt='리뷰 수정' /> |
 
 - 코스 기본 정보, 거리, 고도, 형태, 환경 정보 표시
 - Naver Map 기반 상세 경로 확인
